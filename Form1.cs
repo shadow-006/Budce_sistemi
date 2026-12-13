@@ -194,6 +194,12 @@ public partial class Form1 : Form
         Statistika();
     }
 
+    //tarix dəyişəndə statistikani yenilə
+    private void dateTimePicker1_ValueChanged(object sender, EventArgs e)
+    {
+        Statistika();
+    }
+
     //xanaları sıfırla
     private void button3_Click(object sender, EventArgs e)
     {
